@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio de Eduardo Rodrigues Marques, desenvolvedor júnior em Brasília/DF. Projetos em Python, JavaScript, TypeScript e IA, com código aberto no GitHub.">
+  <title>Eduardo Rodrigues Marques | Desenvolvedor Júnior</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="topo">
+    <nav aria-label="Navegação principal">
+      <a class="marca" href="#inicio">Eduardo Marques</a>
+      <ul>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#competencias">Competências</a></li>
+        <li><a href="#projetos">Projetos</a></li>
+        <li><a href="#formacao">Formação</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="conteudo">
+    <section class="capa" id="inicio">
+      <p class="capa-local">Brasília, DF</p>
+      <h1>Eduardo Rodrigues Marques</h1>
+      <p class="capa-titulo">Desenvolvedor Júnior</p>
+      <p class="capa-texto">Programo em Python e JavaScript, com projetos em TypeScript e
+        classificação de texto. Gosto de pegar um problema concreto, entender como ele
+        funciona na prática e construir a ferramenta mais simples que resolve.</p>
+      <div class="capa-acoes">
+        <a class="botao botao-principal" href="#projetos">Ver os projetos</a>
+        <a class="botao" href="https://github.com/eduardormarques">Meu GitHub</a>
+        <a class="botao" href="https://www.linkedin.com/in/eduardo-rodrigues-921935234">LinkedIn</a>
+      </div>
+    </section>
+
+    <section id="sobre" class="secao">
+      <h2>Sobre mim</h2>
+      <p>Sou formado em Análise e Desenvolvimento de Sistemas pela UniCEUB (2025) e tenho
+        uma formação completa em Inteligência Artificial e Machine Learning. Meu jeito de
+        aprender é construir: cada projeto aqui nasceu de uma vontade de resolver alguma
+        coisa real, nem que fosse organizar meus próprios gastos ou entender melhor uma
+        fila de chamados.</p>
+      <p>Quase tudo que eu publico tem teste automatizado. Já quebrei código meu mexendo em
+        coisa que parecia simples, então hoje prefiro escrever o teste junto e refatorar
+        sem medo. No momento estou estudando Java com Spring Boot e Angular para crescer
+        no backend e no frontend. Ainda não trabalhei profissionalmente com essas
+        tecnologias, e prefiro dizer isso abertamente.</p>
+    </section>
+
+    <section id="competencias" class="secao">
+      <h2>Competências</h2>
+      <div class="grade-competencias">
+        <article>
+          <h3>Python</h3>
+          <p>Automação, scripts de análise, classificação de texto e testes com unittest.</p>
+        </article>
+        <article>
+          <h3>JavaScript, HTML e CSS</h3>
+          <p>Páginas responsivas e aplicações que rodam no navegador, com ou sem framework.</p>
+        </article>
+        <article>
+          <h3>TypeScript e React</h3>
+          <p>Frontend do MedNet, meu projeto mais completo, com Vite e componentes tipados.</p>
+        </article>
+        <article>
+          <h3>Node e Express</h3>
+          <p>APIs REST com autenticação JWT, Prisma e banco relacional.</p>
+        </article>
+        <article>
+          <h3>IA e Machine Learning</h3>
+          <p>Formação completa na área, aplicada em projetos de classificação.</p>
+        </article>
+        <article>
+          <h3>Estudando agora</h3>
+          <p>Java, Spring Framework, Angular e JPA.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="projetos" class="secao">
+      <h2>Projetos</h2>
+      <p class="secao-intro">Todos com código aberto. Clique para ver o repositório, o README
+        explica como rodar e como testar cada um.</p>
+
+      <div class="grade-projetos">
+        <article class="projeto projeto-destaque">
+          <h3><a href="https://github.com/eduardormarques/MedNet">MedNet</a></h3>
+          <p>Marketplace de farmácias: catálogo de várias lojas, envio e validação de
+            receita médica, pedidos com fluxo de status e entregadores assumindo entregas.
+            É onde juntei frontend, API, banco e login com papéis diferentes.</p>
+          <ul class="tags">
+            <li>TypeScript</li><li>React</li><li>Express</li><li>Prisma</li><li>JWT</li>
+          </ul>
+          <a class="projeto-link" href="https://github.com/eduardormarques/MedNet">Ver no GitHub</a>
+        </article>
+
+        <article class="projeto">
+          <h3><a href="https://github.com/eduardormarques/painel-chamados">Painel de Chamados</a></h3>
+          <p>Sistema de tickets enxuto no navegador: abertura, status, filtro e resumo da
+            fila, com dados salvos localmente e lógica separada da tela para poder testar.</p>
+          <ul class="tags"><li>JavaScript</li><li>HTML</li><li>CSS</li></ul>
+          <a class="projeto-link" href="https://github.com/eduardormarques/painel-chamados">Ver no GitHub</a>
+        </article>
+
+        <article class="projeto">
+          <h3><a href="https://github.com/eduardormarques/analisador-chamados-python">Analisador de Chamados</a></h3>
+          <p>Script em Python que resume uma fila por categoria e prioridade e separa os
+            itens críticos que continuam abertos. Validação de entrada e 11 testes.</p>
+          <ul class="tags"><li>Python</li><li>unittest</li></ul>
+          <a class="projeto-link" href="https://github.com/eduardormarques/analisador-chamados-python">Ver no GitHub</a>
+        </article>
+
+        <article class="projeto">
+          <h3><a href="https://github.com/eduardormarques/classificador-chamados-ia">Classificador de Chamados</a></h3>
+          <p>Recebe a descrição de um chamado e sugere a categoria com percentual de
+            confiança. Quando não reconhece nada, admite em vez de chutar.</p>
+          <ul class="tags"><li>Python</li><li>IA</li><li>Classificação de texto</li></ul>
+          <a class="projeto-link" href="https://github.com/eduardormarques/classificador-chamados-ia">Ver no GitHub</a>
+        </article>
+
+        <article class="projeto">
+          <h3><a href="https://github.com/eduardormarques/Plannerfinanceiro">Planner Financeiro</a></h3>
+          <p>Controle de gastos pessoais no navegador: receitas, despesas por categoria e
+            saldo do mês. Dinheiro tratado em centavos para não dar erro de arredondamento.</p>
+          <ul class="tags"><li>JavaScript</li><li>HTML</li><li>CSS</li></ul>
+          <a class="projeto-link" href="https://github.com/eduardormarques/Plannerfinanceiro">Ver no GitHub</a>
+        </article>
+
+        <article class="projeto">
+          <h3><a href="https://github.com/eduardormarques/Flappy_Birdy-">Flappy Bird</a></h3>
+          <p>O jogo clássico recriado com canvas: gravidade, colisão, pontuação e recorde
+            salvo. A física fica separada do desenho e tem teste próprio.</p>
+          <ul class="tags"><li>JavaScript</li><li>Canvas</li></ul>
+          <a class="projeto-link" href="https://github.com/eduardormarques/Flappy_Birdy-">Ver no GitHub</a>
+        </article>
+
+        <article class="projeto">
+          <h3><a href="https://github.com/eduardormarques/landing-page-html-css">Landing Page</a></h3>
+          <p>Página pessoal feita só com HTML e CSS, sem JavaScript, para treinar layout
+            responsivo e acessibilidade na mão.</p>
+          <ul class="tags"><li>HTML</li><li>CSS</li></ul>
+          <a class="projeto-link" href="https://github.com/eduardormarques/landing-page-html-css">Ver no GitHub</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="formacao" class="secao">
+      <h2>Formação e certificações</h2>
+      <ul class="lista-formacao">
+        <li><strong>Análise e Desenvolvimento de Sistemas</strong>, UniCEUB, concluído em 2025</li>
+        <li><strong>Formação Completa em Inteligência Artificial e Machine Learning</strong></li>
+        <li><strong>ITIL 4 Foundation</strong>, 2025</li>
+        <li><strong>HDI-SCA</strong>, 2025</li>
+        <li><strong>Microsoft MD-102</strong>, 2025</li>
+      </ul>
+    </section>
+
+    <section id="contato" class="secao contato">
+      <h2>Contato</h2>
+      <p>Estou em Brasília/DF e aceito trabalho remoto. O jeito mais rápido de falar comigo
+        é pelo e-mail ou pelo LinkedIn.</p>
+      <ul class="lista-contato">
+        <li>E-mail: <a href="mailto:eduardowork022381@gmail.com">eduardowork022381@gmail.com</a></li>
+        <li>LinkedIn: <a href="https://www.linkedin.com/in/eduardo-rodrigues-921935234">linkedin.com/in/eduardo-rodrigues-921935234</a></li>
+        <li>GitHub: <a href="https://github.com/eduardormarques">github.com/eduardormarques</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Feito por Eduardo Rodrigues Marques com HTML, CSS e um pouco de JavaScript.
+      Código desta página em
+      <a href="https://github.com/eduardormarques/eduardormarques.github.io">github.com/eduardormarques/eduardormarques.github.io</a>.</p>
+    <p class="rodape-ano">© <span id="ano">2026</span> Eduardo Rodrigues Marques</p>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
